@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/x-icon" href="image/favicon.ico" />
+    <meta name="description" content="Signup Page to Create a new account" />
+    <title>SignUp Form</title>
+  </head>
+  <body>
+    <form id="signup-form" action="/submit_signup" method="POST">
+      <main id="maincontainer">
+        <header id="signup-header">
+          <h1>Signup</h1>
+        </header>
+        <main id="signup-main">
+          <div>
+            <input
+              type="text"
+              id="Fullname"
+              name="Fullname"
+              placeholder="Full Name"
+              required
+            /><br />
+            <input
+              type="email"
+              id="Email"
+              name="Email"
+              placeholder="Email"
+              required
+            /><br />
+            <input
+              type="password"
+              id="Password"
+              name="Password"
+              placeholder="Password"
+              required
+            /><br />
+            <input
+              type="password"
+              id="ConfirmPassword"
+              name="ConfirmPassword"
+              placeholder="Confirm Password"
+              required
+            /><br />
+            <input
+              type="date"
+              id="DateOfBirth"
+              name="DateOfBirth"
+              placeholder="Date of Birth"
+              required
+            /><br />
+
+            <input
+              type="radio"
+              id="student"
+              name="Role"
+              value="student"
+              required
+            />
+            <label for="student">Student</label>
+            <input
+              type="radio"
+              id="employee"
+              name="Role"
+              value="employee"
+              required
+            />
+            <label for="employee">Employee</label>
+            <br />
+            <br />
+            <input
+              type="checkbox"
+              id="term"
+              name="term"
+              value="accepted"
+              required
+            />
+            <label for="term">I agree to all the Terms and conditions</label>
+          </div>
+        </main>
+        <footer id="signup-footer">
+          <button id="signup-button" type="submit">
+            <p id="signup-btext">Signup</p>
+          </button>
+        </footer>
+      </main>
+    </form>
+  </body>
+</html>
